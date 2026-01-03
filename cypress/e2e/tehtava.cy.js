@@ -19,9 +19,7 @@ describe('Tehtävä 7: End-to-end testaus', () => {
       'Jyv%C3%A4skyl%C3%A4n_ammattikorkeakoulu'
     );
 
-    // 5. Rullaa kohtaan "Kampukset" (MUOKKATTU)
-    // - Etsitään 'h2' (otsikko), jotta ei tartuta sivupalkkiin
-    // - duration: 2000 tekee 2 sekunnin pehmeän liu'utuksen
+    // 5. Rullaa kohtaan "Kampukset"
     cy.contains('h2', 'Kampukset')
       .scrollIntoView({ duration: 2000 })
       .should('be.visible');
